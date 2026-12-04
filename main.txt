@@ -1,1 +1,2 @@
 This is the main page we are going to develop 
+We are going to develop the below features
