@@ -1,0 +1,1 @@
+we are going to develop the chat feature where the chat will be encrypted
